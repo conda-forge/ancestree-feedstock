@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.3.0"
+  version: "0.4.0"
 
 package:
   name: ancestree
@@ -10,7 +10,7 @@ package:
 source:
   # The PyPI distribution is 'ancestree-popgen'. The import name and this conda package are 'ancestree'.
   url: https://pypi.org/packages/source/a/ancestree-popgen/ancestree_popgen-${{ version }}.tar.gz
-  sha256: b61f2f7b3848d37eecfe7a522f1dc99a50391b24a0400fea64cff0dbc9b37248
+  sha256: 461f962db4d724b8aa66de46128cd98bd89abcaeebc7bb57dd4e17858dc95f77
 
 build:
   noarch: python
